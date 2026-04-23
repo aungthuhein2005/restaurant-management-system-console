@@ -1,0 +1,4 @@
+M001|Fried Rice|Main Course|5.50|50
+M002|Chicken Curry|Main Course|7.25|40
+M003|Lemon Tea|Beverage|2.50|80
+M004|Chocolate Cake|Dessert|3.75|25

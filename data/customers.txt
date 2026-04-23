@@ -1,0 +1,3 @@
+C001|Alice Johnson|0911111111|alice@example.com
+C002|Bob Smith|0922222222|bob@example.com
+C003|Clara Lee|0933333333|clara@example.com
